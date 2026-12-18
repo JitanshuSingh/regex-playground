@@ -1,6 +1,6 @@
 # Regex Playground
 
-**GitHub Pages:** [https://theduskydawn.github.io/regex-playground/](https://theduskydawn.github.io/regex-playground/)
+**GitHub Pages:** [https://jitanshusingh.github.io/regex-playground/](https://jitanshusingh.github.io/regex-playground/)
 
 An offline-first, browser-based JavaScript regular-expression learning environment. It runs entirely in the browser: no account, API key, server, analytics, or build step is required.
 
